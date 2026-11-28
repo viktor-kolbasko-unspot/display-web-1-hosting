@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<title>UnSpot Display</title>
+<script>
+  const deepLink = location.pathname.match(/^(.*)\/(spaces\/all|spaces\/view\/new|login)\/?$/);
+  if (deepLink) location.replace(location.origin + deepLink[1] + '/' + location.search + '#/' + deepLink[2]);
+</script>
+<p>Страница не найдена.</p>
+</html>
